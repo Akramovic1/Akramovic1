@@ -1,16 +1,15 @@
 {
   "login": "Akramovic1",
   "since": 2019,
-  "updated": "2026-11-09",
-  "contributions": 11691,
-  "commits": 8818,
-  "activeRepos": 141,
-  "additions": 8265378,
-  "deletions": 680953,
-  "lastYear": 7953,
-  "activeDays": 322,
+  "updated": "2026-11-16",
+  "contributions": 11807,
+  "commits": 8928,
+  "activeRepos": 142,
+  "additions": 8339507,
+  "deletions": 685675,
+  "lastYear": 8055,
+  "activeDays": 324,
   "weeks": [
-    14,
     18,
     25,
     57,
@@ -61,19 +60,20 @@
     847,
     487,
     444,
-    267,
-    296
+    268,
+    398,
+    13
   ],
-  "repositories": 155,
-  "privateRepositories": 65,
+  "repositories": 156,
+  "privateRepositories": 66,
   "languages": [
     [
       "TypeScript",
-      70073603
+      71635002
     ],
     [
       "Python",
-      10024026
+      10159466
     ],
     [
       "Dart",
@@ -81,23 +81,23 @@
     ],
     [
       "JavaScript",
-      5722330
-    ],
-    [
-      "PLpgSQL",
-      1860198
+      5785865
     ],
     [
       "HTML",
-      1508287
+      1978272
+    ],
+    [
+      "PLpgSQL",
+      1893624
+    ],
+    [
+      "CSS",
+      1619972
     ],
     [
       "C",
       1400699
-    ],
-    [
-      "CSS",
-      1386910
     ],
     [
       "Java",
@@ -129,7 +129,7 @@
     ],
     [
       "Shell",
-      285966
+      286083
     ],
     [
       "Perl",
