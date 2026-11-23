@@ -1,16 +1,15 @@
 {
   "login": "Akramovic1",
   "since": 2019,
-  "updated": "2026-11-16",
-  "contributions": 11807,
-  "commits": 8928,
-  "activeRepos": 142,
-  "additions": 8339507,
-  "deletions": 685675,
-  "lastYear": 8055,
-  "activeDays": 324,
+  "updated": "2026-11-23",
+  "contributions": 12000,
+  "commits": 9117,
+  "activeRepos": 146,
+  "additions": 8438867,
+  "deletions": 686953,
+  "lastYear": 8230,
+  "activeDays": 326,
   "weeks": [
-    18,
     25,
     57,
     18,
@@ -62,18 +61,19 @@
     444,
     268,
     398,
-    13
+    206,
+    0
   ],
-  "repositories": 156,
-  "privateRepositories": 66,
+  "repositories": 160,
+  "privateRepositories": 70,
   "languages": [
     [
       "TypeScript",
-      71635002
+      74209606
     ],
     [
       "Python",
-      10159466
+      11941571
     ],
     [
       "Dart",
@@ -81,35 +81,43 @@
     ],
     [
       "JavaScript",
-      5785865
+      6245021
+    ],
+    [
+      "Rust",
+      3540030
+    ],
+    [
+      "C++",
+      3173066
+    ],
+    [
+      "CSS",
+      2512500
     ],
     [
       "HTML",
-      1978272
+      2067000
     ],
     [
       "PLpgSQL",
       1893624
     ],
     [
-      "CSS",
-      1619972
-    ],
-    [
       "C",
-      1400699
+      1418783
     ],
     [
       "Java",
       1133367
     ],
     [
-      "SCSS",
-      793904
+      "Vue",
+      901141
     ],
     [
-      "C++",
-      785677
+      "SCSS",
+      793904
     ],
     [
       "Makefile",
@@ -121,15 +129,11 @@
     ],
     [
       "CMake",
-      371978
-    ],
-    [
-      "Vue",
-      354900
+      394186
     ],
     [
       "Shell",
-      286083
+      287661
     ],
     [
       "Perl",
@@ -137,7 +141,11 @@
     ],
     [
       "Dockerfile",
-      146896
+      147619
+    ],
+    [
+      "GLSL",
+      85624
     ],
     [
       "Kotlin",
