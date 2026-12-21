@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="t d">
 <title id="t">GitHub activity</title>
-<desc id="d">13,153 contributions since 2019, 8,514,028 lines added, 10,255 commits, 164 repositories including 73 private.</desc>
+<desc id="d">13,421 contributions since 2019, 8,553,393 lines added, 10,521 commits, 165 repositories including 73 private.</desc>
 <style>
 .n{font:650 46px/1 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-1.6px;fill:#f0f6fc}
 .l{font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;letter-spacing:1.8px;fill:#8b949e}
@@ -12,82 +12,82 @@
 @media (prefers-reduced-motion:reduce){.bar{animation:none}}
 </style>
 <text class="l" x="0" y="12">CONTRIBUTIONS</text>
-<text class="n" x="-2" y="66">13,153</text>
+<text class="n" x="-2" y="66">13,421</text>
 <text class="s" x="0" y="94">since 2019</text>
 <rect x="220" y="0" width="1" height="96" fill="#30363d"/>
 <text class="l" x="240" y="12">LINES ADDED</text>
-<text class="n" x="238" y="66">8.5M</text>
-<text class="s" x="240" y="94">689k removed</text>
+<text class="n" x="238" y="66">8.6M</text>
+<text class="s" x="240" y="94">694k removed</text>
 <rect x="460" y="0" width="1" height="96" fill="#30363d"/>
 <text class="l" x="480" y="12">COMMITS</text>
-<text class="n" x="478" y="66">10,255</text>
-<text class="s" x="480" y="94">across 150 repositories</text>
+<text class="n" x="478" y="66">10,521</text>
+<text class="s" x="480" y="94">across 151 repositories</text>
 <rect x="700" y="0" width="1" height="96" fill="#30363d"/>
 <text class="l" x="720" y="12">REPOSITORIES</text>
-<text class="n" x="718" y="66">164</text>
+<text class="n" x="718" y="66">165</text>
 <text class="s" x="720" y="94">73 private</text>
 <text class="l" x="0" y="146">LAST 12 MONTHS</text>
-<text class="l" x="960" y="146" text-anchor="end">9,283 CONTRIBUTIONS · 334 ACTIVE DAYS</text>
-<rect class="bar" x="0.0" y="208.2" width="14.2" height="31.8" rx="1.5" style="animation-delay:0ms"/>
-<rect class="bar" x="18.2" y="209.1" width="14.2" height="30.9" rx="1.5" style="animation-delay:12ms"/>
-<rect class="bar" x="36.4" y="194.3" width="14.2" height="45.7" rx="1.5" style="animation-delay:24ms"/>
-<rect class="bar" x="54.6" y="199.0" width="14.2" height="41.0" rx="1.5" style="animation-delay:36ms"/>
-<rect class="bar" x="72.8" y="194.7" width="14.2" height="45.3" rx="1.5" style="animation-delay:48ms"/>
-<rect class="bar" x="90.9" y="204.6" width="14.2" height="35.4" rx="1.5" style="animation-delay:60ms"/>
-<rect class="bar" x="109.1" y="205.2" width="14.2" height="34.8" rx="1.5" style="animation-delay:72ms"/>
-<rect class="bar" x="127.3" y="203.4" width="14.2" height="36.6" rx="1.5" style="animation-delay:84ms"/>
-<rect class="bar" x="145.5" y="213.8" width="14.2" height="26.2" rx="1.5" style="animation-delay:96ms"/>
-<rect class="bar" x="163.7" y="193.6" width="14.2" height="46.4" rx="1.5" style="animation-delay:108ms"/>
-<rect class="bar" x="181.9" y="191.2" width="14.2" height="48.8" rx="1.5" style="animation-delay:120ms"/>
-<rect class="bar" x="200.1" y="202.9" width="14.2" height="37.1" rx="1.5" style="animation-delay:132ms"/>
-<rect class="bar" x="218.3" y="206.6" width="14.2" height="33.4" rx="1.5" style="animation-delay:144ms"/>
-<rect class="bar" x="236.5" y="197.4" width="14.2" height="42.6" rx="1.5" style="animation-delay:156ms"/>
-<rect class="bar" x="254.6" y="198.0" width="14.2" height="42.0" rx="1.5" style="animation-delay:168ms"/>
-<rect class="bar" x="272.8" y="199.0" width="14.2" height="41.0" rx="1.5" style="animation-delay:180ms"/>
-<rect class="bar" x="291.0" y="189.9" width="14.2" height="50.1" rx="1.5" style="animation-delay:192ms"/>
-<rect class="bar" x="309.2" y="182.8" width="14.2" height="57.2" rx="1.5" style="animation-delay:204ms"/>
-<rect class="bar" x="327.4" y="170.8" width="14.2" height="69.2" rx="1.5" style="animation-delay:216ms"/>
-<rect class="bar" x="345.6" y="183.5" width="14.2" height="56.5" rx="1.5" style="animation-delay:228ms"/>
-<rect class="bar" x="363.8" y="183.2" width="14.2" height="56.8" rx="1.5" style="animation-delay:240ms"/>
-<rect class="bar" x="382.0" y="185.9" width="14.2" height="54.1" rx="1.5" style="animation-delay:252ms"/>
+<text class="l" x="960" y="146" text-anchor="end">9,540 CONTRIBUTIONS · 338 ACTIVE DAYS</text>
+<rect class="bar" x="0.0" y="209.1" width="14.2" height="30.9" rx="1.5" style="animation-delay:0ms"/>
+<rect class="bar" x="18.2" y="194.3" width="14.2" height="45.7" rx="1.5" style="animation-delay:12ms"/>
+<rect class="bar" x="36.4" y="199.0" width="14.2" height="41.0" rx="1.5" style="animation-delay:24ms"/>
+<rect class="bar" x="54.6" y="194.7" width="14.2" height="45.3" rx="1.5" style="animation-delay:36ms"/>
+<rect class="bar" x="72.8" y="204.6" width="14.2" height="35.4" rx="1.5" style="animation-delay:48ms"/>
+<rect class="bar" x="90.9" y="205.2" width="14.2" height="34.8" rx="1.5" style="animation-delay:60ms"/>
+<rect class="bar" x="109.1" y="203.4" width="14.2" height="36.6" rx="1.5" style="animation-delay:72ms"/>
+<rect class="bar" x="127.3" y="213.8" width="14.2" height="26.2" rx="1.5" style="animation-delay:84ms"/>
+<rect class="bar" x="145.5" y="193.6" width="14.2" height="46.4" rx="1.5" style="animation-delay:96ms"/>
+<rect class="bar" x="163.7" y="191.2" width="14.2" height="48.8" rx="1.5" style="animation-delay:108ms"/>
+<rect class="bar" x="181.9" y="202.9" width="14.2" height="37.1" rx="1.5" style="animation-delay:120ms"/>
+<rect class="bar" x="200.1" y="206.6" width="14.2" height="33.4" rx="1.5" style="animation-delay:132ms"/>
+<rect class="bar" x="218.3" y="197.4" width="14.2" height="42.6" rx="1.5" style="animation-delay:144ms"/>
+<rect class="bar" x="236.5" y="198.0" width="14.2" height="42.0" rx="1.5" style="animation-delay:156ms"/>
+<rect class="bar" x="254.6" y="199.0" width="14.2" height="41.0" rx="1.5" style="animation-delay:168ms"/>
+<rect class="bar" x="272.8" y="189.9" width="14.2" height="50.1" rx="1.5" style="animation-delay:180ms"/>
+<rect class="bar" x="291.0" y="182.8" width="14.2" height="57.2" rx="1.5" style="animation-delay:192ms"/>
+<rect class="bar" x="309.2" y="170.8" width="14.2" height="69.2" rx="1.5" style="animation-delay:204ms"/>
+<rect class="bar" x="327.4" y="183.5" width="14.2" height="56.5" rx="1.5" style="animation-delay:216ms"/>
+<rect class="bar" x="345.6" y="183.2" width="14.2" height="56.8" rx="1.5" style="animation-delay:228ms"/>
+<rect class="bar" x="363.8" y="185.9" width="14.2" height="54.1" rx="1.5" style="animation-delay:240ms"/>
+<rect class="bar" x="382.0" y="184.1" width="14.2" height="55.9" rx="1.5" style="animation-delay:252ms"/>
 <rect class="bar" x="400.2" y="184.1" width="14.2" height="55.9" rx="1.5" style="animation-delay:264ms"/>
-<rect class="bar" x="418.3" y="184.1" width="14.2" height="55.9" rx="1.5" style="animation-delay:276ms"/>
-<rect class="bar" x="436.5" y="178.1" width="14.2" height="61.9" rx="1.5" style="animation-delay:288ms"/>
-<rect class="bar" x="454.7" y="180.9" width="14.2" height="59.1" rx="1.5" style="animation-delay:300ms"/>
-<rect class="bar" x="472.9" y="176.0" width="14.2" height="64.0" rx="1.5" style="animation-delay:312ms"/>
-<rect class="bar" x="491.1" y="177.2" width="14.2" height="62.8" rx="1.5" style="animation-delay:324ms"/>
-<rect class="bar" x="509.3" y="175.3" width="14.2" height="64.7" rx="1.5" style="animation-delay:336ms"/>
-<rect class="bar" x="527.5" y="193.2" width="14.2" height="46.8" rx="1.5" style="animation-delay:348ms"/>
-<rect class="bar" x="545.7" y="182.8" width="14.2" height="57.2" rx="1.5" style="animation-delay:360ms"/>
-<rect class="bar" x="563.8" y="181.5" width="14.2" height="58.5" rx="1.5" style="animation-delay:372ms"/>
-<rect class="bar" x="582.0" y="191.0" width="14.2" height="49.0" rx="1.5" style="animation-delay:384ms"/>
-<rect class="bar" x="600.2" y="198.0" width="14.2" height="42.0" rx="1.5" style="animation-delay:396ms"/>
-<rect class="bar" x="618.4" y="186.7" width="14.2" height="53.3" rx="1.5" style="animation-delay:408ms"/>
-<rect class="bar" x="636.6" y="188.3" width="14.2" height="51.7" rx="1.5" style="animation-delay:420ms"/>
-<rect class="bar" x="654.8" y="177.7" width="14.2" height="62.3" rx="1.5" style="animation-delay:432ms"/>
-<rect class="bar" x="673.0" y="179.0" width="14.2" height="61.0" rx="1.5" style="animation-delay:444ms"/>
-<rect class="bar" x="691.2" y="178.8" width="14.2" height="61.2" rx="1.5" style="animation-delay:456ms"/>
-<rect class="bar" x="709.4" y="176.2" width="14.2" height="63.8" rx="1.5" style="animation-delay:468ms"/>
-<rect class="bar" x="727.5" y="173.4" width="14.2" height="66.6" rx="1.5" style="animation-delay:480ms"/>
-<rect class="bar" x="745.7" y="181.6" width="14.2" height="58.4" rx="1.5" style="animation-delay:492ms"/>
-<rect class="bar top" x="763.9" y="166.9" width="14.2" height="73.1" rx="1.5" style="animation-delay:504ms"/>
-<rect class="bar top" x="782.1" y="164.0" width="14.2" height="76.0" rx="1.5" style="animation-delay:516ms"/>
-<rect class="bar top" x="800.3" y="169.7" width="14.2" height="70.3" rx="1.5" style="animation-delay:528ms"/>
-<rect class="bar top" x="818.5" y="170.7" width="14.2" height="69.3" rx="1.5" style="animation-delay:540ms"/>
-<rect class="bar" x="836.7" y="175.9" width="14.2" height="64.1" rx="1.5" style="animation-delay:552ms"/>
-<rect class="bar" x="854.9" y="171.8" width="14.2" height="68.2" rx="1.5" style="animation-delay:564ms"/>
-<rect class="bar" x="873.1" y="178.4" width="14.2" height="61.6" rx="1.5" style="animation-delay:576ms"/>
-<rect class="bar" x="891.2" y="171.0" width="14.2" height="69.0" rx="1.5" style="animation-delay:588ms"/>
-<rect class="bar top" x="909.4" y="169.0" width="14.2" height="71.0" rx="1.5" style="animation-delay:600ms"/>
-<rect class="bar" x="927.6" y="184.6" width="14.2" height="55.4" rx="1.5" style="animation-delay:612ms"/>
-<rect class="bar" x="945.8" y="188.9" width="14.2" height="51.1" rx="1.5" style="animation-delay:624ms"/>
+<rect class="bar" x="418.3" y="178.1" width="14.2" height="61.9" rx="1.5" style="animation-delay:276ms"/>
+<rect class="bar" x="436.5" y="180.9" width="14.2" height="59.1" rx="1.5" style="animation-delay:288ms"/>
+<rect class="bar" x="454.7" y="176.0" width="14.2" height="64.0" rx="1.5" style="animation-delay:300ms"/>
+<rect class="bar" x="472.9" y="177.2" width="14.2" height="62.8" rx="1.5" style="animation-delay:312ms"/>
+<rect class="bar" x="491.1" y="175.3" width="14.2" height="64.7" rx="1.5" style="animation-delay:324ms"/>
+<rect class="bar" x="509.3" y="193.2" width="14.2" height="46.8" rx="1.5" style="animation-delay:336ms"/>
+<rect class="bar" x="527.5" y="182.8" width="14.2" height="57.2" rx="1.5" style="animation-delay:348ms"/>
+<rect class="bar" x="545.7" y="181.5" width="14.2" height="58.5" rx="1.5" style="animation-delay:360ms"/>
+<rect class="bar" x="563.8" y="191.0" width="14.2" height="49.0" rx="1.5" style="animation-delay:372ms"/>
+<rect class="bar" x="582.0" y="198.0" width="14.2" height="42.0" rx="1.5" style="animation-delay:384ms"/>
+<rect class="bar" x="600.2" y="186.7" width="14.2" height="53.3" rx="1.5" style="animation-delay:396ms"/>
+<rect class="bar" x="618.4" y="188.3" width="14.2" height="51.7" rx="1.5" style="animation-delay:408ms"/>
+<rect class="bar" x="636.6" y="177.7" width="14.2" height="62.3" rx="1.5" style="animation-delay:420ms"/>
+<rect class="bar" x="654.8" y="179.0" width="14.2" height="61.0" rx="1.5" style="animation-delay:432ms"/>
+<rect class="bar" x="673.0" y="178.8" width="14.2" height="61.2" rx="1.5" style="animation-delay:444ms"/>
+<rect class="bar" x="691.2" y="176.2" width="14.2" height="63.8" rx="1.5" style="animation-delay:456ms"/>
+<rect class="bar" x="709.4" y="173.4" width="14.2" height="66.6" rx="1.5" style="animation-delay:468ms"/>
+<rect class="bar" x="727.5" y="181.6" width="14.2" height="58.4" rx="1.5" style="animation-delay:480ms"/>
+<rect class="bar top" x="745.7" y="166.9" width="14.2" height="73.1" rx="1.5" style="animation-delay:492ms"/>
+<rect class="bar top" x="763.9" y="164.0" width="14.2" height="76.0" rx="1.5" style="animation-delay:504ms"/>
+<rect class="bar top" x="782.1" y="169.7" width="14.2" height="70.3" rx="1.5" style="animation-delay:516ms"/>
+<rect class="bar top" x="800.3" y="170.7" width="14.2" height="69.3" rx="1.5" style="animation-delay:528ms"/>
+<rect class="bar" x="818.5" y="175.9" width="14.2" height="64.1" rx="1.5" style="animation-delay:540ms"/>
+<rect class="bar" x="836.7" y="171.8" width="14.2" height="68.2" rx="1.5" style="animation-delay:552ms"/>
+<rect class="bar" x="854.9" y="178.4" width="14.2" height="61.6" rx="1.5" style="animation-delay:564ms"/>
+<rect class="bar" x="873.1" y="171.0" width="14.2" height="69.0" rx="1.5" style="animation-delay:576ms"/>
+<rect class="bar top" x="891.2" y="169.0" width="14.2" height="71.0" rx="1.5" style="animation-delay:588ms"/>
+<rect class="bar" x="909.4" y="182.8" width="14.2" height="57.2" rx="1.5" style="animation-delay:600ms"/>
+<rect class="bar" x="927.6" y="174.3" width="14.2" height="65.7" rx="1.5" style="animation-delay:612ms"/>
+<rect class="bar" x="945.8" y="210.1" width="14.2" height="29.9" rx="1.5" style="animation-delay:624ms"/>
 <text class="l" x="0" y="280">LANGUAGES</text>
-<rect x="0.0" y="292" width="598.0" height="6" rx="1" fill="#a78bfa"/>
-<rect x="600.0" y="292" width="88.3" height="6" rx="1" fill="#f0f6fc"/>
-<rect x="690.4" y="292" width="66.8" height="6" rx="1" fill="#c9d1d9"/>
-<rect x="759.2" y="292" width="46.8" height="6" rx="1" fill="#8b949e"/>
-<rect x="808.0" y="292" width="24.5" height="6" rx="1" fill="#6e7681"/>
-<rect x="834.4" y="292" width="123.6" height="6" rx="1" fill="#30363d"/>
-<text class="g" x="0" y="322">TypeScript 63%  ·  Python 9%  ·  JavaScript 7%  ·  Dart 5%  ·  Rust 3%  ·  Other 13%</text>
-<text class="g" x="960" y="322" text-anchor="end">PUBLIC + PRIVATE · 2026-12-14</text>
+<rect x="0.0" y="292" width="596.2" height="6" rx="1" fill="#a78bfa"/>
+<rect x="598.2" y="292" width="87.8" height="6" rx="1" fill="#f0f6fc"/>
+<rect x="688.0" y="292" width="67.9" height="6" rx="1" fill="#c9d1d9"/>
+<rect x="757.9" y="292" width="46.5" height="6" rx="1" fill="#8b949e"/>
+<rect x="806.4" y="292" width="24.3" height="6" rx="1" fill="#6e7681"/>
+<rect x="832.7" y="292" width="125.3" height="6" rx="1" fill="#30363d"/>
+<text class="g" x="0" y="322">TypeScript 62%  ·  Python 9%  ·  JavaScript 7%  ·  Dart 5%  ·  Rust 3%  ·  Other 13%</text>
+<text class="g" x="960" y="322" text-anchor="end">PUBLIC + PRIVATE · 2026-12-21</text>
 </svg>
